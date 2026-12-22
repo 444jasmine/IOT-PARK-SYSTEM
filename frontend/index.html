@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT Servo Dashboard</title>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>IoT Control Dashboard</h1>
+      <p>Monitoring dan kontrol servo ESP32</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Status Perangkat</h2>
+
+        <div class="connection">
+          <span id="connectionDot"></span>
+          <span id="connectionText">Memeriksa koneksi...</span>
+        </div>
+
+        <p class="label">Status Servo</p>
+        <h2 id="servoStatus">Memuat...</h2>
+
+        <div class="angle">
+          <span id="servoAngle">0°</span>
+        </div>
+
+        <div class="actions">
+          <button id="openBtn" class="open-btn">
+            BUKA SERVO
+          </button>
+
+          <button id="closeBtn" class="close-btn">
+            TUTUP SERVO
+          </button>
+        </div>
+
+        <p id="message"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>ESP32 Local Wi-Fi Control System</p>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

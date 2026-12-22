@@ -1,0 +1,139 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+header {
+  text-align: center;
+  padding: 35px 15px;
+  background: #0f172a;
+  color: white;
+}
+
+header h1 {
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #cbd5e1;
+}
+
+main {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 0 15px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.card h2 {
+  text-align: center;
+}
+
+.connection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+#connectionDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: gray;
+}
+
+.online {
+  background: #16a34a !important;
+}
+
+.offline {
+  background: #dc2626 !important;
+}
+
+.label {
+  text-align: center;
+  color: #64748b;
+}
+
+.angle {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  margin: 20px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+button {
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.open-btn {
+  background: #16a34a;
+}
+
+.close-btn {
+  background: #dc2626;
+}
+
+button:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+#message {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.success {
+  color: #16a34a;
+}
+
+.error {
+  color: #dc2626;
+}
+
+footer {
+  text-align: center;
+  color: #64748b;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 22px;
+  }
+}
